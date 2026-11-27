@@ -1,1 +1,1 @@
-# servicenow-now-assist-incident-summarizer
+README template
